@@ -26,6 +26,7 @@ body {
   align-items: center;
   /* color: white; */
   /* background-color: black; */
+
 }
 
 input, button, textarea, select {
@@ -44,7 +45,6 @@ img {
   max-inline-size: 100%; 
 }
 
-
 a {
   color: white;
   text-decoration: none;
@@ -57,100 +57,91 @@ a {
   display: flex;
   flex-direction: column;
   align-items: center;
+  /* max-width: 1200px; */
   /* justify-content: space-around; */
-  /* background: linear-gradient(155deg, rgb(19, 145, 224) 45%, transparent 50%); */
+  background: linear-gradient(170deg, rgb(19, 145, 224) 50%, transparent 50%);
   /* background-color: black; */
+  
 
 }
-
-
 
 .top-of-page {
   /* max-width: 500px; */
-  padding: 25px 30px;
-
-  background: linear-gradient(160deg, rgb(19, 145, 224) 55%, transparent 55%);
-
-
+  padding: 120px 30px;
+  /* background: linear-gradient(170deg, rgb(19, 145, 224) 50%, transparent 50%); */
+  max-width: 1400px;
 
 }
 
-.background-decoration {
-  background: linear-gradient(160deg, rgb(19, 145, 224) 45%, transparent 45%);
-  /* position: fixed; */
-  z-index: -999;
-  /* top: -100; */
-  /* left: -150px;
-  right: 0;
-  min-height: 100vh; */
-  top: 0;              
-  left: 0;             
-  right: 0;
-
-  min-height: 100vh;   
-
+.about-me-section {
+  /* display: grid;
+  grid-template-columns: 1fr 1.2fr; */
+  background-color: white;
+  padding: 30px 30px 0px 30px;
+  box-shadow: 0px 10px 13px -7px #000000, 4px 8px 6px 5px rgba(0,0,0,0.1);
+  max-width: 1400px;
+  max-height: 550px;
+  margin: 50px 0px 0px 50px;
+  position: relative;
 
 }
 
-.name-element {
-  background-image: url(/images/me-narrow-for-mobile.jpg);
-  background-size: cover;
-  height:450px;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
+.man-on-computer-img {
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
+  /* width: 643px; */
+  /* min-width: 400px; */
+  /* margin: 0px 300px 0px 0px; */
+  float: left;
+  /* position: absolute; */
+  /* top: 0;
+  left: 0; */
+  width: 400px;
+  margin-top: -180px;
+  margin-left: -80px;
+  padding: 50px 15px 10px 0px;
 
 }
 
 .name {
-  color: black;
+  color: white;
   font-size: 4rem;
-  width: 300px;
-
-}
-.image-container {
-  /* margin-top: 20px; */
-  /* grid-column: 1/-1; 
-  grid-row: 1;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); */
-
+  position: absolute;
+  margin-left: 50px;
+  top: -80px;
+  left: 210px;
+  width: 379px;
 }
 
 
-
-
-
-.about-me-section {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  background-color: white;
-
-
-
-}
 
 .about-me-title {
+  padding-top: 30px;
+  text-align: center;
+
   color: black;
   font-size: 3rem;
-  margin-top: 30px;
 
 }
 
 .about-me-text {
-  margin-top: 15px;
+  /* margin-left: 150px; */
+  /* padding: 15px 10px 10px 350px; */
+  grid-column: 2;
+  grid-row: 1/2;
   font-family: "Lato", sans-serif;
   font-size: 1.5rem;
   line-height: 1.7;
-  /* text-wrap: pretty; */
 }
 
 .contact-icons-container {
-  margin: 10px 0px 20px 0px;
+  /* padding-top: 190px;
+  grid-column: 2;
+  grid-row: 1;
   display: flex;
   justify-content: space-between;
-  gap: 20px;
-
+  gap: 20px; */
+  opacity: 0;
 }
 
 .my-work-title {
@@ -281,15 +272,17 @@ grid-column: 1/5;
   overflow-x: hidden;
 } */
 
-@media (min-width: 500px) {
+
+@media (min-width: 800px) {
+
+  
+}
+
+
   .main {
     /* max-width: 680px; */
   }
-  .top-of-page {
-  /* max-width: none; */
-  /* align-items: start; */
-  
-  }
+
 
   .image-container {
 
@@ -316,39 +309,43 @@ grid-column: 1/5;
     word-wrap: break-word; */
     
   }
+
   .name-element {
-    float: left;
+    /* float: left; */
     /* width: 350px;
     height: 350px; */
-    background-image: url(/images/me.jpg);
-    width: 400px;
-    margin-right: 20px;
+    /* background-image: url(/images/me.jpg); */
+    /* width: 400px; */
+    /* margin-right: 40px; */
 
   }
-  .about-me-section {
-    display: block;
-    margin: 100px 0px 0px 50px;
-    padding: 30px;
-    box-shadow: 0px 10px 13px -7px #000000, 4px 8px 6px 5px rgba(0,0,0,0.1);
+  
 
 
-
-  }
-
-  .name-element{
-    background-image: url(/images/me.jpg);
-    width: 480px;
-  }
 
   .name {
-    width: 400px;
-    transform: translate(80%, -490%);
+    /* width: 400px;
+    transform: translate(80%, -490%); */
     /* border: 1px solid red; */
   }
+
   .contact-icons-container {
     display: flex;
     justify-content: center;
   }
+
+  /* .about-me-section {
+    display: block;
+    margin: 100px 0px 0px 50px;
+
+  } */
+
+  /* .name-element{
+    background-image: url(/images/me.jpg);
+    width: 480px;
+  } */
+
+
 
   .my-work-container {
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -371,4 +368,4 @@ grid-column: 1/5;
   .footer-icons-container {
     grid-column: 2;
   }
-}
+
